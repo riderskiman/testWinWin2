@@ -1,0 +1,17 @@
+# Eclipse / Spring Tool Suite
+.metadata/
+.project
+.classpath
+.settings/
+
+# Maven build
+target/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Eclipse output
+bin/
